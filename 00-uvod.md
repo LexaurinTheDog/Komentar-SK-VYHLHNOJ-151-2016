@@ -20,7 +20,7 @@ Vyhláška bola vydaná v roku 2016 a podľa Slov-Lexu nebola novelizovaná. Spl
 
 ## Systematika vyhlášky
 
-Vyhláška má 17 paragrafov a 8 príloh. Prvé dve skupiny paragrafov majú spoločné nadpisy, ostatné paragrafy vlastné nadpisy:
+Vyhláška má 17 paragrafov a 8 príloh. Paragrafy § 2 a § 3, § 4 a § 5 a § 16 a § 17 majú spoločné nadpisy, ostatné paragrafy (okrem § 1 s nadpisom „Predmet úpravy“) vlastné nadpisy:
 
 - **§ 1** – predmet úpravy,
 - **§ 2 a § 3** – odber pôdnych vzoriek z poľnohospodárskych pozemkov a spôsob a rozsah agrochemického skúšania pôd (okruh pozemkov, termíny, technika odberu, plocha a hĺbka podľa kultúry, odovzdanie vzoriek, rozsah rozborov, vyhodnotenie a výstupy),
