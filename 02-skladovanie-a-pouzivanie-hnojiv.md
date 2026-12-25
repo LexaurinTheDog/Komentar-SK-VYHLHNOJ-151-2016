@@ -100,7 +100,7 @@ Ustanovenie § 9 upravuje **skladovanie jednozložkových hnojív typu dusičnan
 
 Podmienky sú **kumulatívne**. Podľa písmena a) sa hnojivá skladujú len v skladoch, oddelené a chránené pred kontaktom s organickými látkami (príkladmo piliny, slama, drevo, olej, ropné látky) a s látkami alkalicky reagujúcimi (príkladmo vápno a cement). Písmeno b) pripúšťa len **balené** skladovanie, a to v množstve najviac 25 t v jednom sklade; voľne uložené skladovanie podľa § 7 ods. 2 je teda pri týchto hnojivách vylúčené. Písmeno c) vyžaduje ochranu pred priamym slnečným žiarením a teplom zo svetelného zdroja a písmeno d) odstup najmenej 1 m od stropu skladu, tepelného zdroja a svetelného zdroja. Písmeno e) určuje režim skladu: zákaz fajčenia, kúrenia a manipulácie s otvoreným ohňom a označenie nápisom „nebezpečenstvo výbuchu“.
 
-Výpočty v písmenách a) a e) majú charakter príkladov („najmä“), takže skladovateľ musí zabrániť kontaktu aj s inými látkami obdobnej povahy. Limit 25 t sa vzťahuje na jeden sklad; ak podnikateľ potrebuje skladovať väčšie množstvo, musí ho rozdeliť do viacerých skladov, z ktorých každý spĺňa všetky podmienky.
+Výpočty organických látok a látok alkalicky reagujúcich v písmene a) majú charakter príkladov („najmä“), takže skladovateľ musí zabrániť kontaktu aj s inými látkami obdobnej povahy. Limit 25 t sa vzťahuje na jeden sklad; ak podnikateľ potrebuje skladovať väčšie množstvo, musí ho rozdeliť do viacerých skladov, z ktorých každý spĺňa všetky podmienky.
 
 Hranica 28 % dusíka je rozhodujúca pre pôsobnosť ustanovenia: hnojivá s nižším obsahom dusíka alebo viaczložkové hnojivá sa skladujú podľa všeobecných pravidiel § 7. Požiadavky § 9 bolo potrebné spĺňať od 30. mája 2016 (§ 15 ods. 2).
 
